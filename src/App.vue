@@ -1,7 +1,7 @@
 <script></script>
 
 <template>
-  <h1>This is some text. Hello Philippines!</h1>
+  <h1>This is a text. Hello Philippines!</h1>
 </template>
 
 <style></style>
